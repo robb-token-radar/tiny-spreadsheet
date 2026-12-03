@@ -1,5 +1,5 @@
 import*as fs from'node:fs';
-const I=process.env.MAKEFUN_INPUT_DIR||'/input',O=process.env.MAKEFUN_OUTPUT_DIR||'/output';
+const I='/input',O='/output';
 const E=c=>({e:c}),isE=v=>v!==null&&typeof v==='object'&&'e' in v,M=Math;
 const isN=v=>typeof v==='number',isS=v=>typeof v==='string',isB=v=>typeof v==='boolean';
 const[D,V,R,N,A,U,C]=['#DIV/0!','#VALUE!','#REF!','#NAME?','#N/A','#NUM!','#CIRC!'].map(E);
